@@ -229,7 +229,7 @@ a:hover { text-decoration-thickness: 3px; }
 .portada__foto { position: relative; margin-top: 1.5rem; }
 .portada__foto img {
   width: 100%;
-  aspect-ratio: 6 / 5;
+  aspect-ratio: 4 / 3;
   object-fit: cover;
   background: var(--arena);
   border-radius: var(--radio-foto) var(--radio-foto) var(--radio-foto) 7rem;

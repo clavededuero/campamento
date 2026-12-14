@@ -76,7 +76,7 @@ Cada foto existe en dos tamaños, para que en el móvil se descargue la pequeña
 
 | Foto | Archivos | Proporción |
 |---|---|---|
-| Portada | `img/portada-1200.webp` y `img/portada-600.webp` | 6:5 (1200 × 1000 y 600 × 500 px) |
+| Portada | `img/portada-1200.webp` y `img/portada-600.webp` | 4:3 (1200 × 900 y 600 × 450 px) |
 | San Esteban | `img/san-esteban-1200.webp` y `img/san-esteban-600.webp` | 4:3 (1200 × 900 y 600 × 450 px) |
 
 Pasos:
