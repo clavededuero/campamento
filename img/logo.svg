@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Clave de Duero">
+  <!-- Corchea (marrón) -->
+  <g fill="none" stroke="#3B2314" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M47 50 L49 13"/>
+    <path d="M49 13 C55 4 62 6 66 13 C70 20 77 21 84 13"/>
+  </g>
+  <ellipse cx="38.5" cy="51" rx="11.5" ry="8.2" transform="rotate(-24 38.5 51)" fill="#3B2314"/>
+  <!-- Tres ondas: río y pentagrama (terracota) -->
+  <g fill="none" stroke="#B85042" stroke-width="6.5" stroke-linecap="round" transform="rotate(-5 50 78)">
+    <path d="M14 67 q9 -8 18 0 t18 0 t18 0 t18 0"/>
+    <path d="M14 79 q9 -8 18 0 t18 0 t18 0 t18 0"/>
+    <path d="M14 91 q9 -8 18 0 t18 0 t18 0 t18 0"/>
+  </g>
+</svg>

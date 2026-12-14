@@ -1,0 +1,23 @@
+# Configuración de Netlify. No hace falta tocarla.
+[build]
+  publish = "."
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    X-Frame-Options = "DENY"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=(), interest-cohort=()"
+
+[[headers]]
+  for = "/fuentes/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+# La carpeta recursos/ (PDF de identidad) no se publica en la web
+[[redirects]]
+  from = "/recursos/*"
+  to = "/404.html"
+  status = 404
+  force = true
